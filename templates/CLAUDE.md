@@ -29,6 +29,14 @@ Test what can break: server functions, loaders, validators, state transitions, u
 - **TanStack Start + prerendering**:  both of the above; also assert prerendered routes return static HTML with no client runtime.
 - **React Email**: Vitest snapshots for markup; assert dynamic props (links, names, conditionals) render correctly.
 
+## Verification
+- Done means proven. Before building, state the proof you will show: a screenshot of the working page, the real request and response, numbers traced to their source, one real run end to end. End every "done" with that proof, and list what was not shown first.
+- Use what you built the way a user would. Passing tests and types do not replace that.
+- The builder does not grade. Work that ships to other people gets a review and a run-through from a fresh subagent that never saw the build.
+- One-way doors (send, delete, pay, publish, activate, destroy) are mine to open. Take the reversible sibling: draft, archive, plan, test list. A project that can reach customers, money or production data registers its doors in `.claude/one-way-doors.json`.
+- When I correct the same thing twice, build a check that fails on it (lint rule, test, hook) and show it red, in place of a new line in this file.
+- With the `ai-trust` plugin installed these are the skills `proof-of-done`, `feature-map`, `fresh-verifier`, `one-way-doors` and `correction-to-check`.
+
 ## Containers
 - Runtime is **OrbStack**, not Docker Desktop. The `docker` / `docker compose` CLI is unchanged:  use it normally.
 - Never suggest installing or starting Docker Desktop, Colima, or `docker-machine`. If the daemon is unreachable, the fix is `orb start`.
